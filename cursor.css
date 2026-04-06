@@ -1,0 +1,134 @@
+/* ========================================
+   CUSTOM CURSOR STYLES - FIXED
+   Always visible, proper z-index
+   ======================================== */
+
+/* Hide default cursor on desktop only */
+@media (hover: hover) and (pointer: fine) {
+    body {
+        cursor: none;
+    }
+    
+    a, button, .custom-cta, .cta-button, .badge, .ripple-container {
+        cursor: none;
+    }
+}
+
+/* Custom cursor container */
+.custom-cursor {
+    position: fixed;
+    pointer-events: none;
+    z-index: 999999;
+}
+
+/* Main cursor dot */
+.cursor-dot {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 8px;
+    height: 8px;
+    background: white;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: transform 0.15s ease, opacity 0.3s ease;
+    pointer-events: none;
+    z-index: 999999;
+    mix-blend-mode: difference;
+}
+
+/* Cursor circle follower */
+.cursor-circle {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    border: 2px solid white;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.3s ease, height 0.3s ease, opacity 0.3s ease;
+    pointer-events: none;
+    z-index: 999998;
+    mix-blend-mode: difference;
+}
+
+/* Cursor outline glow */
+.cursor-outline {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    z-index: 999997;
+    background: radial-gradient(circle, 
+        rgba(255, 255, 255, 0.15) 0%, 
+        rgba(255, 255, 255, 0) 70%
+    );
+    transition: width 0.3s ease, height 0.3s ease, opacity 0.3s ease;
+    mix-blend-mode: screen;
+}
+
+/* Hover state */
+body.cursor-hover .cursor-circle {
+    width: 60px;
+    height: 60px;
+}
+
+body.cursor-hover .cursor-dot {
+    transform: translate(-50%, -50%) scale(1.5);
+}
+
+/* Click state */
+body.cursor-click .cursor-circle {
+    width: 30px;
+    height: 30px;
+    transition: width 0.1s ease, height 0.1s ease;
+}
+
+body.cursor-click .cursor-dot {
+    transform: translate(-50%, -50%) scale(0.5);
+}
+
+/* Hide cursor when it leaves window */
+body.cursor-hidden .cursor-dot,
+body.cursor-hidden .cursor-circle,
+body.cursor-hidden .cursor-outline {
+    opacity: 0;
+}
+
+/* Link hover */
+body.cursor-link .cursor-circle {
+    width: 70px;
+    height: 70px;
+}
+
+/* Button hover */
+body.cursor-button .cursor-circle {
+    width: 80px;
+    height: 80px;
+}
+
+/* Mobile - restore default cursor */
+@media (max-width: 1024px), (hover: none) {
+    body,
+    body * {
+        cursor: auto !important;
+    }
+    
+    .custom-cursor,
+    .cursor-dot,
+    .cursor-circle,
+    .cursor-outline {
+        display: none !important;
+    }
+}
+
+/* Loader has default cursor */
+#loader,
+#loader * {
+    cursor: auto !important;
+}

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip-O-India - Your Travel Business Growth Partner</title>
+    
+    <!-- All CSS Files -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="loader.css">
+    <link rel="stylesheet" href="cursor.css">
+    <link rel="stylesheet" href="ripple.css">
+    <link rel="stylesheet" href="animations.css">
+    
+    <!-- Preload logo for faster loading -->
+    <link rel="preload" href="logo.png" as="image">
+</head>
+<body>
+    
+    <!-- ========================================
+         LOADING SCREEN
+         ======================================== -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-background">
+            <!-- Animated particles in background -->
+            <div class="particle-container">
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+                <div class="particle"></div>
+            </div>
+            
+            <!-- Main loader content -->
+            <div class="loader-content">
+                <!-- Logo container with 3D effect -->
+                <div class="logo-container">
+                    <div class="logo-3d-wrapper">
+                        <img src="logo.png" alt="Trip-O-India" class="loader-logo">
+                        <div class="logo-glow"></div>
+                    </div>
+                </div>
+                
+                <!-- Animated text -->
+                <div class="loader-text">
+                    <h1 class="loader-title">
+                        <span class="letter">T</span>
+                        <span class="letter">R</span>
+                        <span class="letter">I</span>
+                        <span class="letter">P</span>
+                        <span class="letter">-</span>
+                        <span class="letter">O</span>
+                        <span class="letter">-</span>
+                        <span class="letter">I</span>
+                        <span class="letter">N</span>
+                        <span class="letter">D</span>
+                        <span class="letter">I</span>
+                        <span class="letter">A</span>
+                    </h1>
+                    <p class="loader-subtitle">Your Travel Business Growth Partner</p>
+                </div>
+                
+                <!-- Progress bar -->
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                        <div class="progress-glow"></div>
+                    </div>
+                    <div class="progress-percentage" id="progressText">0%</div>
+                </div>
+                
+                <!-- Loading status text -->
+                <div class="loading-status" id="loadingStatus">Initializing...</div>
+            </div>
+            
+            <!-- Decorative circles -->
+            <div class="circle-orbit">
+                <div class="orbit-circle orbit-1"></div>
+                <div class="orbit-circle orbit-2"></div>
+                <div class="orbit-circle orbit-3"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================
+         MAIN CONTENT
+         ======================================== -->
+    <div class="container">
+        
+        <!-- Ultra Premium Hero -->
+        <div class="hero">
+            <div class="hero-content">
+                <div class="logo-section">
+                    <div class="company-name">🌍 TRIP-O-INDIA</div>
+                    <div class="tagline">Your Travel Business Growth Partner</div>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="hero-stat ripple-container">
+                        <span class="stat-icon">✈️</span>
+                        <div class="stat-number">8000+</div>
+                        <div class="stat-label">Travelers Booked</div>
+                    </div>
+                    
+                    <div class="hero-stat ripple-container">
+                        <span class="stat-icon">🏆</span>
+                        <div class="stat-number">100+</div>
+                        <div class="stat-label">Clients Served</div>
+                    </div>
+                    
+                    <div class="hero-stat ripple-container">
+                        <span class="stat-icon">📈</span>
+                        <div class="stat-number">50%+</div>
+                        <div class="stat-label">Lead Conversion</div>
+                    </div>
+                    
+                    <div class="hero-stat ripple-container">
+                        <span class="stat-icon">💎</span>
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Client Retention</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="rainbow-divider"></div>
+
+        <!-- Lead Generation Section -->
+        <div class="section section-vibrant-1">
+            <h2 class="section-title">🎯 Verified Lead Generation</h2>
+            <p class="section-subtitle">Premium Quality Leads That Actually Convert</p>
+            
+            <div class="lead-pricing-hero">
+                <div class="lead-intro">
+                    <h3>Double-Verified Exclusive Leads</h3>
+                    <p>Every single lead is <strong>OTP verified + Call verified</strong> before delivery. 100% exclusive to the business - never shared with competitors. Real travelers, real interest, ready to book!</p>
+                    
+                    <div class="minimum-leads-banner">
+                        📊 Minimum Order: 50 Leads | Pricing Based on Volume
+                    </div>
+                    
+                    <div class="verification-badges">
+                        <div class="badge ripple-container">📱 OTP Verified</div>
+                        <div class="badge ripple-container">📞 Call Verified</div>
+                        <div class="badge ripple-container">🔒 100% Exclusive</div>
+                    </div>
+                </div>
+
+                <div class="pricing-tiers">
+                    <!-- Tier 1 -->
+                    <div class="pricing-tier ripple-container glass-card-3d">
+                        <div class="tier-header">
+                            <span class="tier-icon">🚀</span>
+                            <div class="tier-name">Starter Volume</div>
+                            <div class="tier-volume">Below 150 Leads/Month</div>
+                            <div class="tier-minimum-badge">
+                                Minimum: 50 Leads
+                            </div>
+                        </div>
+                        
+                        <div class="tier-price">
+                            <div class="price-amount">₹150</div>
+                            <div class="price-label">Per Lead</div>
+                        </div>
+                        
+                        <ul class="tier-features">
+                            <li>OTP + Call Verified</li>
+                            <li>Complete Traveler Information</li>
+                            <li>100% Exclusive (Non-Shared)</li>
+                            <li>Pan-India Coverage</li>
+                            <li>Travel Preferences Captured</li>
+                            <li>Budget Qualified Prospects</li>
+                        </ul>
+                        
+                        <div class="tier-example">
+                            <strong>Example:</strong> 100 Leads = ₹15,000/month<br>
+                            <span style="font-size: 0.85em; opacity: 0.9; display: block; margin-top: 10px;">
+                                (Minimum 50 leads = ₹7,500/month)
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Tier 2 -->
+                    <div class="pricing-tier ripple-container glass-card-3d">
+                        <div class="tier-header">
+                            <span class="tier-icon">💰</span>
+                            <div class="tier-name">High Volume</div>
+                            <div class="tier-volume">150+ Leads/Month</div>
+                            <div class="tier-minimum-badge" style="background: linear-gradient(135deg, #4ECDC4 0%, #45B7D1 100%);">
+                                Minimum: 50 Leads
+                            </div>
+                        </div>
+                        
+                        <div class="tier-price">
+                            <div class="price-amount">₹110</div>
+                            <div class="price-label">Per Lead</div>
+                        </div>
+                        
+                        <ul class="tier-features">
+                            <li>Everything in Starter Volume</li>
+                            <li>Volume Discount Pricing</li>
+                            <li>Priority Support</li>
+                            <li>Faster Delivery</li>
+                            <li>Dedicated Account Manager</li>
+                            <li>Monthly Performance Reports</li>
+                        </ul>
+                        
+                        <div class="tier-example">
+                            <strong>Example:</strong> 200 Leads = ₹22,000/month<br>
+                            <span style="font-size: 0.85em; opacity: 0.9; display: block; margin-top: 10px;">
+                                (150 leads minimum at this rate = ₹16,500/month)
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lead-info-section-wrapper">
+                    <h3 class="lead-info-title">
+                        What Information Comes with Each Lead?
+                    </h3>
+                    <div style="display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; margin-top: 40px;">
+                        <div class="lead-info-badge ripple-container">
+                            👤 Full Name
+                        </div>
+                        <div class="lead-info-badge ripple-container">
+                            📱 Phone Number
+                        </div>
+                        <div class="lead-info-badge ripple-container">
+                            📧 Email Address
+                        </div>
+                        <div class="lead-info-badge ripple-container">
+                            🗺️ Travel Preferences
+                        </div>
+                        <div class="lead-info-badge ripple-container">
+                            📅 Timeline & Budget
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="rainbow-divider"></div>
+
+        <!-- Complete Services Section -->
+        <div class="section section-vibrant-2">
+            <h2 class="section-title">🎨 Complete Digital Marketing Solutions</h2>
+            <p class="section-subtitle">Customized packages for every travel business need</p>
+            
+            <div style="text-align: center; max-width: 1000px; margin: 0 auto 80px auto; padding: 50px; background: rgba(255,255,255,0.5); border-radius: 30px;">
+                <h3 style="font-size: 3em; color: #2c3e50; margin-bottom: 20px; font-weight: 800;">
+                    ✨ Every Business is Unique
+                </h3>
+                <p style="font-size: 1.8em; color: #34495e; line-height: 1.9;">
+                    Share requirements and we'll customize the perfect package with the best pricing. From single services to complete marketing solutions - we've got it all covered!
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Video Production -->
+                <div class="service-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="service-icon">🎬</span>
+                    <h3>Video Production & Editing</h3>
+                    <p>Professional travel videos that inspire bookings and drive engagement across all platforms.</p>
+                    <ul class="service-features">
+                        <li>Reels, Shorts & YouTube Videos</li>
+                        <li>Complete Editing & Effects</li>
+                        <li>SEO Optimization</li>
+                        <li>Multi-Platform Upload</li>
+                        <li>Thumbnail Creation</li>
+                    </ul>
+                    <div class="custom-cta ripple-container">📞 Contact for Custom Quote</div>
+                </div>
+
+                <!-- Social Media Management -->
+                <div class="service-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="service-icon">📱</span>
+                    <h3>Social Media Management</h3>
+                    <p>Complete social media presence management to keep audience engaged and packages selling.</p>
+                    <ul class="service-features">
+                        <li>Facebook, Instagram, YouTube</li>
+                        <li>LinkedIn & X (Twitter)</li>
+                        <li>Content Creation & Posting</li>
+                        <li>Professional Captions & Hashtags</li>
+                        <li>Engagement Management</li>
+                    </ul>
+                    <div class="custom-cta ripple-container">📞 Contact for Custom Quote</div>
+                </div>
+
+                <!-- SEO Content Writing -->
+                <div class="service-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="service-icon">✍️</span>
+                    <h3>SEO Content Writing</h3>
+                    <p>Rank-optimized travel content that drives organic traffic and converts readers to customers.</p>
+                    <ul class="service-features">
+                        <li>Destination Guides</li>
+                        <li>Package Descriptions</li>
+                        <li>Blog Posts & Articles</li>
+                        <li>RankMath Optimized</li>
+                        <li>Keyword Research Included</li>
+                    </ul>
+                    <div class="custom-cta ripple-container">📞 Contact for Custom Quote</div>
+                </div>
+
+                <!-- Website Services -->
+                <div class="service-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="service-icon">🌐</span>
+                    <h3>Website Services</h3>
+                    <p>Professional travel websites that showcase packages beautifully and convert visitors to bookings.</p>
+                    <ul class="service-features">
+                        <li>Website Design & Development</li>
+                        <li>Mobile-Responsive Design</li>
+                        <li>Booking Integration</li>
+                        <li>Speed Optimization</li>
+                        <li>Maintenance & Updates</li>
+                    </ul>
+                    <div class="custom-cta ripple-container">📞 Contact for Custom Quote</div>
+                </div>
+
+                <!-- Branding & Design -->
+                <div class="service-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="service-icon">🎨</span>
+                    <h3>Branding & Logo Design</h3>
+                    <p>Create memorable travel brand identities that stand out and build trust with travelers.</p>
+                    <ul class="service-features">
+                        <li>Logo Design</li>
+                        <li>Brand Identity Development</li>
+                        <li>Marketing Collateral</li>
+                        <li>Social Media Graphics</li>
+                        <li>Print Materials</li>
+                    </ul>
+                    <div class="custom-cta ripple-container">📞 Contact for Custom Quote</div>
+                </div>
+
+                <!-- Google Ads -->
+                <div class="service-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="service-icon">🎯</span>
+                    <h3>Google Ads Management</h3>
+                    <p>Targeted advertising campaigns that put travel packages in front of ready-to-book travelers.</p>
+                    <ul class="service-features">
+                        <li>Campaign Strategy & Setup</li>
+                        <li>Keyword Research</li>
+                        <li>Ad Copywriting</li>
+                        <li>Budget Optimization</li>
+                        <li>Performance Tracking</li>
+                    </ul>
+                    <div class="custom-cta ripple-container">📞 Contact for Custom Quote</div>
+                </div>
+
+                <!-- Facebook Marketing -->
+                <div class="service-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="service-icon">📘</span>
+                    <h3>Facebook Marketing</h3>
+                    <p>Grow Facebook presence organically and through paid campaigns to reach more travelers.</p>
+                    <ul class="service-features">
+                        <li>Page Promotion & Growth</li>
+                        <li>Lead Generation Campaigns</li>
+                        <li>Ad Management</li>
+                        <li>Audience Targeting</li>
+                        <li>Analytics & Reporting</li>
+                    </ul>
+                    <div class="custom-cta ripple-container">📞 Contact for Custom Quote</div>
+                </div>
+
+                <!-- UGC Content -->
+                <div class="service-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="service-icon">📸</span>
+                    <h3>UGC Content Creation</h3>
+                    <p>Authentic user-generated style content that builds trust and drives engagement.</p>
+                    <ul class="service-features">
+                        <li>UGC-Style Videos</li>
+                        <li>Testimonial Content</li>
+                        <li>Customer Story Videos</li>
+                        <li>Authentic Storytelling</li>
+                        <li>Social Proof Content</li>
+                    </ul>
+                    <div class="custom-cta ripple-container">📞 Contact for Custom Quote</div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 100px; padding: 60px; background: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%); border-radius: 40px; color: white;">
+                <h3 style="font-size: 4em; margin-bottom: 30px; font-weight: 900;">
+                    🚀 Ready to Customize a Package?
+                </h3>
+                <p style="font-size: 2em; margin-bottom: 40px; opacity: 0.95;">
+                    Share business requirements and we'll create a perfect solution with transparent pricing!
+                </p>
+                <a href="https://wa.me/918017417662?text=Hi%20Trip-O-India,%20I'd%20like%20to%20discuss%20customized%20digital%20marketing%20solutions%20for%20my%20travel%20business!" class="cta-button ripple-container" style="display: inline-block; background: white; color: #FF6B6B; padding: 30px 70px; border-radius: 60px; font-size: 2em; font-weight: bold; text-decoration: none; box-shadow: 0 15px 45px rgba(0,0,0,0.2);">
+                    💬 Get Custom Quote
+                </a>
+            </div>
+        </div>
+
+        <div class="rainbow-divider"></div>
+
+        <!-- Why Choose Section -->
+        <div class="section section-vibrant-3">
+            <h2 class="section-title">🏆 Why Travel Businesses Choose Us</h2>
+            <p class="section-subtitle">Results that speak louder than promises</p>
+            
+            <div class="why-choose-grid">
+                <div class="why-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="why-icon">🎯</span>
+                    <h4>Travel Industry Specialists</h4>
+                    <p>5+ years exclusively working with travel businesses. Deep understanding of what sells packages and converts travelers.</p>
+                </div>
+                
+                <div class="why-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="why-icon">✅</span>
+                    <h4>Double Verification</h4>
+                    <p>Every lead OTP + call verified before delivery. No time wasted on fake numbers or uninterested prospects.</p>
+                </div>
+                
+                <div class="why-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="why-icon">🔒</span>
+                    <h4>100% Exclusive Leads</h4>
+                    <p>Leads belong to the business alone. Never shared, never resold to competitors. Complete exclusivity guaranteed.</p>
+                </div>
+                
+                <div class="why-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="why-icon">📈</span>
+                    <h4>50%+ Conversion Rate</h4>
+                    <p>Verified leads convert at 50%+ rate vs industry average of 10-15%. Quality over quantity always wins.</p>
+                </div>
+                
+                <div class="why-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="why-icon">💎</span>
+                    <h4>98% Client Retention</h4>
+                    <p>Clients stay because results speak. 98% retention rate proves consistent quality and reliable service delivery.</p>
+                </div>
+                
+                <div class="why-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="why-icon">🌍</span>
+                    <h4>8000+ Bookings Generated</h4>
+                    <p>Over 8000 travelers have booked through campaigns. Real results, real bookings, real business growth.</p>
+                </div>
+                
+                <div class="why-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="why-icon">⚡</span>
+                    <h4>Fast Turnaround</h4>
+                    <p>Quick response times, regular delivery, no delays. Business can't wait - neither do we.</p>
+                </div>
+                
+                <div class="why-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="why-icon">🤝</span>
+                    <h4>Partnership Approach</h4>
+                    <p>Not just a service provider - a growth partner. Business success is our success. Long-term thinking always.</p>
+                </div>
+                
+                <div class="why-card ripple-container glass-card-3d scroll-reveal">
+                    <span class="why-icon">💰</span>
+                    <h4>Transparent Pricing</h4>
+                    <p>No hidden costs, no surprises. Clear pricing, honest quotes, straightforward terms. Trust built on transparency.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="rainbow-divider"></div>
+
+        <!-- Contact Section -->
+        <div class="contact-section">
+            <h2>Let's Grow the Travel Business Together! 🚀</h2>
+            <p>Ready for verified leads and complete digital marketing solutions?</p>
+            
+            <div class="contact-cards">
+                <div class="contact-card ripple-container">
+                    <span class="contact-icon">👤</span>
+                    <div class="contact-label">Connect With</div>
+                    <div class="contact-value">Shreya Mukherjee</div>
+                    <div style="margin-top: 15px; font-size: 1.3em;">Founder & CEO</div>
+                </div>
+                
+                <div class="contact-card ripple-container">
+                    <span class="contact-icon">📱</span>
+                    <div class="contact-label">Call or WhatsApp</div>
+                    <div class="contact-value">+91 80174 17662</div>
+                </div>
+                
+                <div class="contact-card ripple-container">
+                    <span class="contact-icon">✉️</span>
+                    <div class="contact-label">Email</div>
+                    <div class="contact-value">hello@tripoindia.com</div>
+                </div>
+            </div>
+            
+            <a href="https://wa.me/918017417662?text=Hi%20Trip-O-India,%20I'm%20interested%20in%20growing%20my%20travel%20business!" class="cta-button ripple-container">
+                💬 Let's Talk Growth
+            </a>
+            
+            <p style="margin-top: 80px; font-size: 1.8em;">
+                ✈️ Verified Leads | 🎬 Video Production | 📱 Social Media | 🌐 Complete Solutions
+            </p>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p style="font-size: 1.8em; margin-bottom: 25px;">
+                <strong>🌍 Trip-O-India</strong> - Your Travel Business Growth Partner
+            </p>
+            <p style="font-size: 1.4em;">
+                Specialized in Travel Industry Digital Marketing & Lead Generation
+            </p>
+            <p style="margin-top: 30px; opacity: 0.8;">
+                © 2024 Trip-O-India. All rights reserved.
+            </p>
+        </div>
+    </div>
+
+    <!-- ========================================
+         ALL JAVASCRIPT FILES
+         ======================================== -->
+    <script src="loader.js"></script>
+    <script src="cursor.js"></script>
+    <script src="ripple.js"></script>
+    <script src="animations.js"></script>
+
+<!-- Scroll to Top Button (added by animations.js) -->
+    
+</body>
+</html>
